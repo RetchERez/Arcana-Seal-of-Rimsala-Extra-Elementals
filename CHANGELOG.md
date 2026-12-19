@@ -1,4 +1,4 @@
-# Changelog — Arcana: Seal of Rimsala - Elementals (add-on for Seal of Rimsala v3.0)
+# Changelog — Arcana Seal of Rimsala - Elementals Add-On (add-on for Seal of Rimsala v3.0)
 
 ## v1.0 — release
 - **Art:** Raiko, Ferro, Astra and Shade each have their own portrait, battle and attack cards and palettes (the placeholder recolours are gone). The original Arcana card frame and rivets are kept on every card.
@@ -20,7 +20,7 @@
   - Titan Maul (Metal, Axs), Steel Mail (Metal, Rooks/Axs), Saint Robe (Light, Teefa/Sarah), Shade Shield (casts Shadow Bolt, Rooks/Sarah/Axs): Endless Tower 1F-2F.
   - Dawn Blade (Light, casts Smite, Rooks/Darwin), Night Plate (Dark, Rooks/Darwin): Bizance Castle.
   - Stats are pitched against the vanilla gear found in the same places. Like Arcana's other one-of-a-kind treasures (Spirit Bangle, Crystal Sword), they sell for 1 GP, so they can't be cashed in.
-- **Name:** the project is now called Arcana: Seal of Rimsala - Elementals.
+- **Name:** the project is now called Arcana Seal of Rimsala - Elementals Add-On.
 - **Fix:** with a new spirit in the spirit slot, some battles froze right at the start (empty text box, no COMBAT menu). At battle start the game picks a random party member for the opening text and looked it up in tables that only covered the original characters. New spirits now use valid entries. Found by long random-play testing; about 1 battle in 4 could be affected.
 - **Patch:** data the add-on reuses from Seal of Rimsala is copied from your own ROM when patching instead of being stored in the patch; the patch only applies to Seal of Rimsala v3.0.
 

@@ -1,4 +1,4 @@
-Arcana: Seal of Rimsala - Elementals v1.0
+Arcana Seal of Rimsala - Elementals Add-On v1.0
 An add-on patch for Seal of Rimsala v3.0
 
 Adds four new summonable spirits and four new elements (Lightning, Metal, Light, Dark) to Arcana (SNES, HAL Laboratory, 1992), on top of SarahShinespark's Seal of Rimsala v3.0.
@@ -31,7 +31,7 @@ Because Lightning is now its own element, Seal of Rimsala's Wind is made fully w
 INSTALLING (ORDER MATTERS)
 1. Start from an unheadered Arcana (USA) ROM: CRC32 C891B297.
 2. Apply Seal of Rimsala v3.0 (sor_v3.ips, from its romhacking.net page). Result must be: CRC32 D8F4E882, SHA-256 d8d440a9aa4281576b523c04768910800e0d96b47f50ccf1107cb037fa2f8d56.
-3. Apply Arcana Seal of Rimsala - Elementals v1.0.bps to that ROM with Flips, beat, or the romhacking.net online patcher.
+3. Apply Arcana Seal of Rimsala - Elementals Add-On v1.0.bps to that ROM with Flips, beat, or the romhacking.net online patcher.
    Result: CRC32 610F12A9, SHA-256 4435069be02a171f0b67c9c676ff238e5a4f6cbafc30bb6f5601d3fe4f94829c.
 
 Saves from Seal of Rimsala v3.0 load fine; the new spirits start not yet found.

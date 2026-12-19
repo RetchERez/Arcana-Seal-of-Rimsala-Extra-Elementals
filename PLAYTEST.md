@@ -1,6 +1,6 @@
 # Playtest checklist — v1.0
 
-Patch: `Arcana Seal of Rimsala - Elementals v1.0.bps` onto Seal of Rimsala v3.0 (CRC32 D8F4E882).
+Patch: `Arcana Seal of Rimsala - Elementals Add-On v1.0.bps` onto Seal of Rimsala v3.0 (CRC32 D8F4E882).
 Everything below passed in the emulator except where noted; these are the points worth a real playthrough.
 
 1. **Finishers:** use a finisher (Thunderclap, Ironfall, Eclipse) on a boss. It should feel strong but not end the fight alone.

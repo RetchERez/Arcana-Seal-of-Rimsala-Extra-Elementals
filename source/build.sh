@@ -1,5 +1,5 @@
 #!/bin/sh
-# Build Arcana: Seal of Rimsala - Elementals. Usage: ./build.sh <version>   e.g. ./build.sh 0.1a
+# Build Arcana Seal of Rimsala - Elementals Add-On. Usage: ./build.sh <version>   e.g. ./build.sh 0.1a
 set -e
 cd "$(dirname "$0")"
 VER=${1:?version}

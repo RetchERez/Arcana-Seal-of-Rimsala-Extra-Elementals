@@ -1,4 +1,4 @@
-# Known issues — Arcana: Seal of Rimsala - Elementals v1.0 (add-on for Seal of Rimsala v3.0)
+# Known issues — Arcana Seal of Rimsala - Elementals Add-On v1.0 (add-on for Seal of Rimsala v3.0)
 
 ## Open issues
 None known.
