@@ -1,0 +1,8 @@
+*.sfc
+*.smc
+*.srm
+*.state
+source/art/
+source/src/gen_*.asm
+source/build/
+__pycache__/
