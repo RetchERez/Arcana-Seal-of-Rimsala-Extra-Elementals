@@ -57,3 +57,7 @@ Saves from Seal of Rimsala v3.0 load fine; the new spirits start not yet found.
 
 ## Disclaimer
 Not affiliated with, endorsed by, or connected to SarahShinespark (creator of *Seal of Rimsala*) or HAL Laboratory. No ROMs or ROM data are distributed: the patch only works on a Seal of Rimsala v3.0 ROM that you make yourself from your own copy of *Arcana*.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
